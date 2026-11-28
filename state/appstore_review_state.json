@@ -178,7 +178,7 @@
       "entity_type": "IAE",
       "name": "Personalized Meal Match",
       "platform": "IOS",
-      "state": "PAST"
+      "state": "ARCHIVED"
     },
     "IAE:6836766241": {
       "app_id": "6801429174",
@@ -201,5 +201,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-11-28T10:15:53.554680+00:00"
+  "updated_at": "2026-11-28T18:26:02.542044+00:00"
 }
