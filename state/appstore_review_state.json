@@ -140,6 +140,16 @@
       "platform": "IOS",
       "state": "READY_FOR_SALE / READY_FOR_DISTRIBUTION"
     },
+    "APP_VERSION:dc9a7648-beb7-43d7-9001-0db3d9f432db": {
+      "app_id": "6827501881",
+      "app_name": "Toddler Parenting, Parentice",
+      "bundle_id": "com.parenting.help.parentice",
+      "entity_id": "dc9a7648-beb7-43d7-9001-0db3d9f432db",
+      "entity_type": "APP_VERSION",
+      "name": "1.0.2",
+      "platform": "IOS",
+      "state": "PREPARE_FOR_SUBMISSION"
+    },
     "APP_VERSION:e1a9514c-8b6c-4a0c-a8bc-d9e76ca3e36c": {
       "app_id": "6801429174",
       "app_name": "Recipes & Meal Planner,Orienna",
@@ -159,6 +169,18 @@
       "name": "1.0.3",
       "platform": "IOS",
       "state": "READY_FOR_SALE / READY_FOR_DISTRIBUTION"
+    },
+    "CPP:66902dc9-75f7-4e9b-aba9-2931cf70435c": {
+      "app_id": "6801429174",
+      "app_name": "Recipes & Meal Planner,Orienna",
+      "bundle_id": "com.meals.senior.orienna",
+      "entity_id": "66902dc9-75f7-4e9b-aba9-2931cf70435c",
+      "entity_type": "CPP",
+      "name": "Orienna Section 1",
+      "parent_id": "0f73036e-8754-4c84-8960-0dc80ea93061",
+      "platform": "IOS",
+      "state": "WAITING_FOR_REVIEW",
+      "version": "1"
     },
     "IAE:6810605100": {
       "app_id": "6801429174",
@@ -201,5 +223,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-11-30T04:09:03.516495+00:00"
+  "updated_at": "2026-11-30T16:07:13.461899+00:00"
 }
