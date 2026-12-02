@@ -179,7 +179,7 @@
       "name": "Orienna Section 1",
       "parent_id": "0f73036e-8754-4c84-8960-0dc80ea93061",
       "platform": "IOS",
-      "state": "WAITING_FOR_REVIEW",
+      "state": "APPROVED",
       "version": "1"
     },
     "IAE:6810605100": {
@@ -223,5 +223,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-01T06:51:12.430983+00:00"
+  "updated_at": "2026-12-02T04:19:30.620543+00:00"
 }
