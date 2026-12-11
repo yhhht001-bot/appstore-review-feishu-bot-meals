@@ -221,7 +221,27 @@
       "name": "Parentice Black Friday Practice V1",
       "platform": "IOS",
       "state": "PUBLISHED"
+    },
+    "IAE:6846201464": {
+      "app_id": "6801429174",
+      "app_name": "Orienna Recipes Healthy Meals",
+      "bundle_id": "com.meals.senior.orienna",
+      "entity_id": "6846201464",
+      "entity_type": "IAE",
+      "name": "Orienna Christmas Recipes 2026 1212",
+      "platform": "IOS",
+      "state": "WAITING_FOR_REVIEW"
+    },
+    "IAE:6846208015": {
+      "app_id": "6827501881",
+      "app_name": "Toddler Parenting, Parentice",
+      "bundle_id": "com.parenting.help.parentice",
+      "entity_id": "6846208015",
+      "entity_type": "IAE",
+      "name": "Parentice Christmas Practice 2026",
+      "platform": "IOS",
+      "state": "DRAFT"
     }
   },
-  "updated_at": "2026-12-11T04:20:07.080383+00:00"
+  "updated_at": "2026-12-11T21:21:48.309345+00:00"
 }
