@@ -230,7 +230,7 @@
       "entity_type": "IAE",
       "name": "Orienna Christmas Recipes 2026 1212",
       "platform": "IOS",
-      "state": "WAITING_FOR_REVIEW"
+      "state": "PUBLISHED"
     },
     "IAE:6846208015": {
       "app_id": "6827501881",
@@ -240,8 +240,8 @@
       "entity_type": "IAE",
       "name": "Parentice Christmas Practice 2026",
       "platform": "IOS",
-      "state": "WAITING_FOR_REVIEW"
+      "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-14T08:14:44.318918+00:00"
+  "updated_at": "2026-12-15T05:37:32.453611+00:00"
 }
