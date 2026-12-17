@@ -116,9 +116,9 @@
       "bundle_id": "com.meals.senior.orienna",
       "entity_id": "b9b4a0b7-4b70-414c-aefe-fb1b2858ded0",
       "entity_type": "APP_VERSION",
-      "name": "1.1.2",
+      "name": "2.0.0",
       "platform": "IOS",
-      "state": "PREPARE_FOR_SUBMISSION"
+      "state": "WAITING_FOR_REVIEW"
     },
     "APP_VERSION:d15458a7-1ed4-4507-87f7-0d562c272490": {
       "app_id": "6801429174",
@@ -146,9 +146,9 @@
       "bundle_id": "com.parenting.help.parentice",
       "entity_id": "dc9a7648-beb7-43d7-9001-0db3d9f432db",
       "entity_type": "APP_VERSION",
-      "name": "1.0.2",
+      "name": "1.1.0",
       "platform": "IOS",
-      "state": "PREPARE_FOR_SUBMISSION"
+      "state": "WAITING_FOR_REVIEW"
     },
     "APP_VERSION:e1a9514c-8b6c-4a0c-a8bc-d9e76ca3e36c": {
       "app_id": "6801429174",
@@ -243,5 +243,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-17T02:45:46.450991+00:00"
+  "updated_at": "2026-12-17T09:39:20.400046+00:00"
 }
