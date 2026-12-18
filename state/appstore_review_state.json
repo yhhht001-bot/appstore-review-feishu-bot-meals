@@ -158,7 +158,7 @@
       "entity_type": "APP_VERSION",
       "name": "1.1.0",
       "platform": "IOS",
-      "state": "WAITING_FOR_REVIEW"
+      "state": "READY_FOR_SALE / READY_FOR_DISTRIBUTION"
     },
     "APP_VERSION:e1a9514c-8b6c-4a0c-a8bc-d9e76ca3e36c": {
       "app_id": "6801429174",
@@ -191,6 +191,18 @@
       "platform": "IOS",
       "state": "APPROVED",
       "version": "1"
+    },
+    "CPP:7451a02b-b661-4357-9402-610bffb45412": {
+      "app_id": "6801429174",
+      "app_name": "Orienna Recipes Healthy Meals",
+      "bundle_id": "com.meals.senior.orienna",
+      "entity_id": "7451a02b-b661-4357-9402-610bffb45412",
+      "entity_type": "CPP",
+      "name": "Orienna Section 1",
+      "parent_id": "0f73036e-8754-4c84-8960-0dc80ea93061",
+      "platform": "IOS",
+      "state": "WAITING_FOR_REVIEW",
+      "version": "2"
     },
     "IAE:6810605100": {
       "app_id": "6801429174",
@@ -253,5 +265,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-18T05:52:17.445540+00:00"
+  "updated_at": "2026-12-18T12:32:00.639145+00:00"
 }
