@@ -189,7 +189,7 @@
       "name": "Orienna Section 1",
       "parent_id": "0f73036e-8754-4c84-8960-0dc80ea93061",
       "platform": "IOS",
-      "state": "APPROVED",
+      "state": "REPLACED_WITH_NEW_VERSION",
       "version": "1"
     },
     "CPP:7451a02b-b661-4357-9402-610bffb45412": {
@@ -201,7 +201,7 @@
       "name": "Orienna Section 1",
       "parent_id": "0f73036e-8754-4c84-8960-0dc80ea93061",
       "platform": "IOS",
-      "state": "WAITING_FOR_REVIEW",
+      "state": "APPROVED",
       "version": "2"
     },
     "IAE:6810605100": {
@@ -265,5 +265,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-18T17:52:28.514490+00:00"
+  "updated_at": "2026-12-18T21:52:52.746774+00:00"
 }
